@@ -1,0 +1,78 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+.header{
+    background-color: #544c65;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    margin: 0;
+    button{
+        background-color: transparent;
+        border: transparent;
+        color: white;
+        transition: all 0.3s;
+    }
+    button:hover{
+        opacity: 0.5;
+        cursor: pointer;
+    }
+}
+main{
+    display: flex;
+    flex-direction: row;
+   
+}
+.divInicio{
+    width: 15%;
+    h1{
+        font-size: 28px;
+        margin-left: 5px;
+    }
+}
+.orgDiv{
+    display: flex; 
+    flex-direction: column;
+    margin: 0 40px auto auto;
+    width: 100vh;
+}
+.rellDiv{
+    padding: 5%;
+}
+.homeProducts{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.product{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: transparent;
+    border: transparent;
+    transition: all 0.3s;
+    cursor: pointer;
+    width: 20%;
+    img{
+        width: 100%;
+    }
+    h2{
+        font-size: 16px;
+        margin: auto auto 50px auto;
+    }
+}
+.product:hover{
+    opacity: 0.6;
+}
+@media screen and (max-width:750px) {
+    .product{
+        width: 25%;
+    }
+}
+.lccc{
+    display: inline;
+}
